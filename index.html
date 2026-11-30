@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио Анастасии Корзун: семантическая вёрстка, современный CSS и учебные проекты БГУ.">
+  <meta name="theme-color" content="#f5f3ee">
+  <title>Анастасия Корзун — Frontend-разработчик</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Анастасия Корзун — на главную">
+        <span class="brand__mark" aria-hidden="true">АК</span>
+        <span class="brand__name">Анастасия Корзун</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#about">Обо мне</a></li>
+          <li><a class="site-nav__link" href="#projects">Проекты</a></li>
+          <li><a class="site-nav__link" href="#skills">Навыки</a></li>
+        </ul>
+      </nav>
+
+      <a class="button button--primary site-header__cta" href="#contacts">Связаться</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Frontend · HTML5 · Modern CSS</p>
+          <h1 class="hero__title" id="hero-title">Превращаю идеи в ясные и доступные интерфейсы</h1>
+          <p class="hero__lead">
+            Я Анастасия Корзун, начинающий фронтенд-разработчик. Соединяю системный подход из дизайна с аккуратной семантической вёрсткой и проверяю каждый макет на реальных экранах.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">Смотреть проекты</a>
+            <a class="button button--ghost" href="https://github.com/korzunas" target="_blank" rel="noopener noreferrer">GitHub-профиль</a>
+          </div>
+          <ul class="hero__facts" aria-label="Ключевые факты">
+            <li><strong>4</strong><span>проекта в портфолио</span></li>
+            <li><strong>0</strong><span>строк JavaScript</span></li>
+            <li><strong>320+</strong><span>пикселей без скролла</span></li>
+          </ul>
+        </div>
+
+        <figure class="hero__media">
+          <picture>
+            <source srcset="images/portrait.webp" type="image/webp">
+            <img
+              src="images/portrait.png"
+              alt="Абстрактный аватар Анастасии: силуэт на фиолетовом геометричном фоне"
+              width="480"
+              height="600"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </picture>
+          <figcaption>Неидентифицирующий аватар · авторская графика</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about__layout">
+        <header class="section__heading">
+          <p class="eyebrow">01 / Обо мне</p>
+          <h2 class="section__title" id="about-title">Дизайн-мышление плюс инженерная точность</h2>
+        </header>
+
+        <div class="about__text">
+          <p>
+            До погружения во фронтенд я работала над визуальным проектированием в Figma и координировала командный макет танцевальной студии «ДВИЖ». Этот опыт научил меня выстраивать дизайн-систему, договариваться о компонентах и видеть интерфейс как единое целое, а не набор разрозненных блоков.
+          </p>
+          <p>
+            Теперь переношу эти принципы в код: сначала продумываю смысловую структуру, затем раскладку и только после этого — детали. Мне важны предсказуемый каскад, адаптивность от 320 px и интерфейс, которым удобно пользоваться с клавиатуры.
+          </p>
+        </div>
+
+        <aside class="about-note" aria-labelledby="about-note-title">
+          <h3 id="about-note-title">Сейчас в фокусе</h3>
+          <dl class="facts-list">
+            <div>
+              <dt>Изучаю</dt>
+              <dd>Container Queries и доступность</dd>
+            </div>
+            <div>
+              <dt>Следующий шаг</dt>
+              <dd>Vanilla JavaScript и работа с API</dd>
+            </div>
+            <div>
+              <dt>Рабочий файл</dt>
+              <dd><code>Корзун_Анастасия_ППОИС2609/css/style.css</code></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__heading section__heading--split">
+          <div>
+            <p class="eyebrow">02 / Избранные работы</p>
+            <h2 class="section__title" id="projects-title">От макета к живой странице</h2>
+          </div>
+          <p class="section__subtitle">Три работы первого семестра и план флагманского проекта на JavaScript.</p>
+        </header>
+
+        <div class="projects-grid">
+          <div class="project-slot">
+            <article class="project-card">
+              <div class="project-card__media">
+                <img src="images/project-figma.webp" alt="Десктопный макет лендинга танцевальной студии ДВИЖ" width="640" height="360" loading="lazy" decoding="async">
+              </div>
+              <div class="project-card__body">
+                <p class="badge">Figma · командная работа</p>
+                <h3 class="project-card__title">Дизайн-система «ДВИЖ»</h3>
+                <p class="project-card__desc">Адаптивный лендинг студии: дизайн-токены, варианты кнопок, Auto Layout, мобильный первый экран и интерактивный прототип.</p>
+                <dl class="project-meta">
+                  <div>
+                    <dt>Моя роль</dt>
+                    <dd>Тим-лид, Header, Hero, Directions</dd>
+                  </div>
+                  <div>
+                    <dt>Команда</dt>
+                    <dd>Анастасия Корзун, Артём Кузнецов</dd>
+                  </div>
+                </dl>
+                <p class="project-card__footer"><a class="project-card__link" href="https://github.com/korzunas/figma-lesson1/tree/homework-figma-1-team/Korzun_team" target="_blank" rel="noopener noreferrer">Открыть проект <span aria-hidden="true">↗</span></a></p>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-slot">
+            <article class="project-card">
+              <div class="project-card__media">
+                <img src="images/project-dashboard.webp" alt="Панель мониторинга с тремя карточками на CSS Flexbox" width="640" height="360" loading="lazy" decoding="async">
+              </div>
+              <div class="project-card__body">
+                <p class="badge">HTML5 · Flexbox</p>
+                <h3 class="project-card__title">Аналитический Dashboard</h3>
+                <p class="project-card__desc">Панель мониторинга на гибком ряде карточек: адаптивный порядок блоков, метаданные через <code>&lt;dl&gt;</code> и клавиатурная навигация.</p>
+                <dl class="project-meta">
+                  <div>
+                    <dt>Фокус</dt>
+                    <dd>Flexbox, order, overflow-wrap</dd>
+                  </div>
+                  <div>
+                    <dt>Проверка</dt>
+                    <dd>320, 768 и 1024 px</dd>
+                  </div>
+                </dl>
+                <p class="project-card__footer"><a class="project-card__link" href="https://github.com/korzunas/css_lesson_10/tree/homework-10/Korzun_Anastasiya_PPOIS2609" target="_blank" rel="noopener noreferrer">Открыть код <span aria-hidden="true">↗</span></a></p>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-slot">
+            <article class="project-card">
+              <div class="project-card__media">
+                <img src="images/project-dvizh.webp" alt="Главный экран коммерческой витрины студии танцев ДВИЖ" width="640" height="360" loading="lazy" decoding="async">
+              </div>
+              <div class="project-card__body">
+                <p class="badge">CSS Grid · коммерческая витрина</p>
+                <h3 class="project-card__title">Сайт студии «ДВИЖ»</h3>
+                <p class="project-card__desc">Вёрстка собственного Figma-макета: многослойный Hero, Bento-сетка, витрина педагогов, тарифы на <code>:has()</code> и FAQ без JavaScript.</p>
+                <dl class="project-meta">
+                  <div>
+                    <dt>Фокус</dt>
+                    <dd>Grid, subgrid, адаптивная типографика</dd>
+                  </div>
+                  <div>
+                    <dt>Результат</dt>
+                    <dd>Уровень PRO</dd>
+                  </div>
+                </dl>
+                <p class="project-card__footer"><a class="project-card__link" href="https://github.com/korzunas/css_lesson_11/tree/homework-11/Корзун_Анастасия_ППОИС2609" target="_blank" rel="noopener noreferrer">Открыть код <span aria-hidden="true">↗</span></a></p>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-slot project-slot--featured">
+            <article class="project-card" data-featured="true">
+              <div class="project-card__media">
+                <img src="images/project-flagship.webp" alt="Концепт расписания занятий с фильтрами и карточками тренировок" width="640" height="360" loading="lazy" decoding="async">
+              </div>
+              <div class="project-card__body">
+                <p class="badge badge--accent">Флагманский анонс · второй семестр</p>
+                <h3 class="project-card__title">«ДВИЖ»: моё расписание</h3>
+                <p class="project-card__desc">Веб-приложение для учеников танцевальной студии. Пользователь выберет направление и уровень, соберёт недельное расписание и отметит посещённые занятия.</p>
+                <dl class="project-meta">
+                  <div>
+                    <dt>Будущий интерактив</dt>
+                    <dd>Фильтры, избранное, отметки посещений</dd>
+                  </div>
+                  <div>
+                    <dt>Будущий стек</dt>
+                    <dd>Vanilla JS, LocalStorage, REST API</dd>
+                  </div>
+                </dl>
+                <p class="project-card__footer"><a class="project-card__link" href="#contacts">Обсудить идею <span aria-hidden="true">→</span></a></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section__heading">
+          <p class="eyebrow">03 / Инструменты</p>
+          <h2 class="section__title" id="skills-title">Технический стек без лишней магии</h2>
+        </header>
+
+        <ul class="skills-list">
+          <li class="skill-slot">
+            <article class="skill-group">
+              <h3>Семантика и A11y</h3>
+              <ul>
+                <li>HTML5 и логичная иерархия заголовков</li>
+                <li>Списки определений и вложенные списки</li>
+                <li>Skip-link и заметный <code>:focus-visible</code></li>
+              </ul>
+            </article>
+          </li>
+          <li class="skill-slot">
+            <article class="skill-group">
+              <h3>Современный CSS</h3>
+              <ul>
+                <li>Grid, Flexbox и <code>minmax(min(...))</code></li>
+                <li>CSS Nesting и каскадные слои <code>@layer</code></li>
+                <li>Два именованных контейнера <code>@container</code></li>
+              </ul>
+            </article>
+          </li>
+          <li class="skill-slot">
+            <article class="skill-group">
+              <h3>Процесс и качество</h3>
+              <ul>
+                <li>Figma, дизайн-токены и handoff</li>
+                <li>Git, атомарные коммиты и Pull Requests</li>
+                <li>Проверка в DevTools и GitHub Pages</li>
+              </ul>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="eyebrow">04 / Контакты</p>
+        <h2 class="site-footer__title">Давайте сделаем что-то полезное</h2>
+        <p class="site-footer__text">Открыта к стажировкам, учебным командам и небольшим фронтенд-проектам.</p>
+      </div>
+      <address class="contacts-list">
+        <a href="mailto:nastya.korzon.11@gmail.com">nastya.korzon.11@gmail.com</a>
+        <a href="https://github.com/korzunas" target="_blank" rel="noopener noreferrer">github.com/korzunas</a>
+      </address>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>© 2026 Анастасия Корзун</p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
