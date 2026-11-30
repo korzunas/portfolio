@@ -772,6 +772,24 @@
   }
 
   @media (max-width: 40rem) {
+    .site-header__inner {
+      gap: var(--space-1);
+    }
+
+    .brand__mark {
+      width: 2rem;
+    }
+
+    .brand__name {
+      font-size: 0.875rem;
+    }
+
+    .site-header__cta {
+      min-height: 2.5rem;
+      padding: var(--space-1) 0.75rem;
+      font-size: 0.875rem;
+    }
+
     .section {
       padding-block: var(--space-6);
     }
